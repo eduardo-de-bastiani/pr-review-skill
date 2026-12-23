@@ -1,0 +1,23 @@
+# OS and editor artifacts
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Local environment and logs
+.env
+.env.*
+*.log
+
+# Temporary and review artifacts
+*.tmp
+.reviews/
+
+# Skill installer output
+.agents/
+.claude/
+.gemini/
+skills-lock.json
